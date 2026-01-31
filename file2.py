@@ -1,0 +1,6 @@
+a=input("enter you file name : ")
+b=input("enter your mode : ")
+x=open(a,b)
+z=x.read()
+print(z)
+x.close()
